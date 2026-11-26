@@ -225,7 +225,10 @@ window.LECTURE_NOTES = {
         detail: "Bir iddia kurmak: Konudan soruya, sorudan iddiaya; iyi bir iddianın dört özelliği; üç katlı iddia; çalışma iddiası; karşı görüşü hesaba katmak; dört adımlı paragraf iskeleti; giriş, sonuç ve geçiş sözcükleri; APA 7 ile metin içinde kaynak gösterme ve kaynakça; denemenin konusu ve planı." },
       { week: 3, date: "11 November 2026",
         title: "3. Hafta Notu",
-        detail: "Okuyucunun gözüyle: Yazar kendi metnini neden göremez; geri bildirimin dört katmanı; iyi geri bildirim vermek ve almak; tersine taslak; birincil ve ikincil kaynak; kaynakların dört basamağı; dipnotun peşinden gitmek ve nerede aranır; kaynağa güven ve kaynak kontrol listesi; APA 7 ile ikinci elden atıf." }
+        detail: "Okuyucunun gözüyle: Yazar kendi metnini neden göremez; geri bildirimin dört katmanı; iyi geri bildirim vermek ve almak; tersine taslak; birincil ve ikincil kaynak; kaynakların dört basamağı; dipnotun peşinden gitmek ve nerede aranır; kaynağa güven ve kaynak kontrol listesi; APA 7 ile ikinci elden atıf." },
+      { week: 4, date: "2 December 2026",
+        title: "4. Hafta Notu",
+        detail: "Sözü pişirmek: Revizyon ve son okuma; geri bildirimden revizyon planına; revizyonun dört hamlesi; cümleyi netleştirmek; bir giriş paragrafının revizyonu; kesme işareti ve kaynakçanın son kontrolü (APA 7); internetteki bilgiyi doğrulamak ve yanal okuma; yapay zekâ ve uydurma kaynak sorunu; teslim öncesi kontrol listesi; dört haftanın haritası." }
     ]
   }
 
