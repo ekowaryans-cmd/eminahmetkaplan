@@ -226,7 +226,7 @@ window.LECTURE_NOTES = {
       { week: 3, date: "11 November 2026",
         title: "3. Hafta Notu",
         detail: "Okuyucunun gözüyle: Yazar kendi metnini neden göremez; geri bildirimin dört katmanı; iyi geri bildirim vermek ve almak; tersine taslak; birincil ve ikincil kaynak; kaynakların dört basamağı; dipnotun peşinden gitmek ve nerede aranır; kaynağa güven ve kaynak kontrol listesi; APA 7 ile ikinci elden atıf." },
-      { week: 4, date: "2 December 2026",
+      { week: 4, date: "27 November 2026",
         title: "4. Hafta Notu",
         detail: "Sözü pişirmek: Revizyon ve son okuma; geri bildirimden revizyon planına; revizyonun dört hamlesi; cümleyi netleştirmek; bir giriş paragrafının revizyonu; kesme işareti ve kaynakçanın son kontrolü (APA 7); internetteki bilgiyi doğrulamak ve yanal okuma; yapay zekâ ve uydurma kaynak sorunu; teslim öncesi kontrol listesi; dört haftanın haritası." }
     ]
