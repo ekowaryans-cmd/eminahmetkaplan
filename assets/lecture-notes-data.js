@@ -177,12 +177,20 @@ window.LECTURE_NOTES = {
         title: "Data screening, reverse coding and reliability analysis in SPSS",
         detail: "Opening a survey dataset in SPSS, reverse-scoring negatively worded items, computing a scale score, and running Cronbach's alpha with item analysis. This week also opens the final project: each team reports its own survey dataset by filling in the report template, and the sample report shows the expected content and format.",
         materials: {
-          note: "The sample report is fully worked on a fictional dataset; every table in it can be reproduced in SPSS with the sample dataset and the SPSS syntax. Team datasets and survey forms will be added to this week.",
+          note: "The sample report is fully worked on a fictional dataset; every table in it can be reproduced in SPSS with the sample dataset and the SPSS syntax. Each team downloads its own zip file, which contains the team's survey form (Word) and dataset (CSV). When opening a CSV file in SPSS, select only Comma as the delimiter and Period as the decimal symbol in the Text Import Wizard; answers that contain spaces are written with underscores in the data files.",
           files: [
             { file: "SM_Sample_Report.pdf", label: "Sample report", ext: "pdf" },
             { file: "SM_Report_Template.docx", label: "Report template", ext: "docx" },
             { file: "SM_Sample_Data.csv", label: "Sample dataset", ext: "csv" },
             { file: "SM_Sample_Syntax.sps", label: "SPSS syntax", ext: "sps" }
+          ],
+          alert: "Find your team by your own student number: each team is listed by its members' entry year and the last three digits of their student numbers (e.g. 25\u2026019). If your number is missing or appears under the wrong team, contact the instructor before working on the data.",
+          teams: [
+            { file: "SM_Team1_Exercise.zip", label: "Team 1 (Exercise): 25…006, 25…019, 25…025", ext: "zip", download: "SM_Team1_Exercise.zip" },
+            { file: "SM_Team2_Nutrition.zip", label: "Team 2 (Nutrition): 25…013, 25…021, 25…032", ext: "zip", download: "SM_Team2_Nutrition.zip" },
+            { file: "SM_Team3_Education.zip", label: "Team 3 (Education): 25…014, 25…016, 25…018", ext: "zip", download: "SM_Team3_Education.zip" },
+            { file: "SM_Team4_Social_Media.zip", label: "Team 4 (Social media): 25…017, 25…023, 26…016", ext: "zip", download: "SM_Team4_Social_Media.zip" },
+            { file: "SM_Team5_Life_Satisfaction.zip", label: "Team 5 (Life satisfaction): 25…005, 25…009, 25…022, 25…029", ext: "zip", download: "SM_Team5_Life_Satisfaction.zip" }
           ]
         } },
       { week: 10, date: "1 December 2026",

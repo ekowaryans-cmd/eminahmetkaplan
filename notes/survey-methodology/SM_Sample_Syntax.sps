@@ -8,12 +8,15 @@
 * ADIM 0. VERIYI ACMA.
 * SM_Sample_Data.csv dosyasini SPSS'te menuden acin:
 * File > Open > Data > Files of type: CSV (*.csv) > dosyayi secin > Open.
-* Text Import Wizard acilir; varsayilan secimlerle ilerleyin.
+* Text Import Wizard acilir. Ayirici (delimiter) olarak YALNIZCA Comma isaretli olmalidir;
+* Space (bosluk) isaretliyse kaldirin.
+* Ondalik isareti (decimal symbol) olarak Period (nokta) secilmelidir; Comma secilirse ondalikli sayilar bos okunur.
+* Veri dosyasinda bosluk iceren cevaplar alt cizgiyle yazilmistir (ornek: 3._sinif_ve_ustu).
 * Degisken adlarinin ilk satirdan okundugundan ve uyku_saati degiskeninin sayi olarak geldiginden emin olun.
 * Veri acildiktan sonra bu dosyanin tamamini Run > All ile calistirin.
 
 * ADIM 1. METIN DEGISKENLERINI SAYIYA CEVIRME (gruplama testleri icin).
-* Alfabetik sira: Erkek=1 Kadin=2 / 1. sinif=1 2. sinif=2 3. sinif ve ustu=3 / Ev veya aile yani=1 Yurt=2.
+* Alfabetik sira: Erkek=1 Kadin=2 / 1._sinif=1 2._sinif=2 3._sinif_ve_ustu=3 / Ev_veya_aile_yani=1 Yurt=2.
 AUTORECODE VARIABLES=cinsiyet sinif barinma
   /INTO cins_k sinif_k barinma_k
   /PRINT.

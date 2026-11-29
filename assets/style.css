@@ -197,6 +197,8 @@ footer{border-top:1px solid var(--line);padding:36px 0;color:var(--muted);font-s
 .week-reading{margin-top:8px;color:var(--muted)!important}
 .week-reading span{font-size:.7rem;letter-spacing:.08em;text-transform:uppercase;margin-right:9px;color:var(--accent-deep)}
 .week-files{display:flex;flex-wrap:wrap;gap:9px;margin-top:14px}
+.team-files{flex-direction:column;align-items:flex-start}
+.week-body p.materials-alert{margin-top:16px;color:#c0392b;font-weight:700}
 .file-chip{display:inline-flex;align-items:center;gap:9px;background:var(--white);border:1px solid var(--line);
   border-radius:6px;padding:7px 14px 7px 8px;font-size:.84rem;color:var(--ink);transition:all .2s}
 .file-chip:hover{border-color:var(--accent);transform:translateY(-2px);box-shadow:0 8px 18px -12px rgba(22,38,63,.4)}

@@ -85,13 +85,19 @@
   function materialsBlock(c, w){
     var m = w.materials;
     if (!m || !m.files || !m.files.length) return Promise.resolve('');
-    return Promise.all(m.files.map(function(f){
-      var url = c.folder + f.file;
-      return exists(url).then(function(ok){ return ok ? chip(url, f.label, f.ext, f.download) : ''; });
-    })).then(function(chips){
-      var html = chips.join('');
-      if (!html) return '';
-      return '<div class="week-files">' + html + '</div>' +
+    var teams = m.teams || [];
+    function chips(list){
+      return Promise.all(list.map(function(f){
+        var url = c.folder + f.file;
+        return exists(url).then(function(ok){ return ok ? chip(url, f.label, f.ext, f.download) : ''; });
+      }));
+    }
+    return Promise.all([chips(m.files), chips(teams)]).then(function(r){
+      var html = r[0].join(''), teamHtml = r[1].join('');
+      if (!html && !teamHtml) return '';
+      return (html ? '<div class="week-files">' + html + '</div>' : '') +
+        (teamHtml ? (m.alert ? '<p class="materials-alert">' + esc(m.alert) + '</p>' : '') +
+          '<div class="week-files team-files">' + teamHtml + '</div>' : '') +
         (m.note ? '<p class="week-reading">' + esc(m.note) + '</p>' : '');
     });
   }
