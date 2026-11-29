@@ -132,7 +132,7 @@ window.LECTURE_NOTES = {
       ["Class", "Tuesdays, 10:30"],
       ["Office hours", "Mondays and Tuesdays, 13:30-14:30"]
     ],
-    summary: "The full cycle of a survey study: questionnaire design, levels of measurement, sampling, reliability and validity, parametric and nonparametric tests, and the analysis and reporting of findings in jamovi, with SPSS demonstrated and a ready-made Python script provided.",
+    summary: "The full cycle of a survey study: questionnaire design, levels of measurement, sampling, reliability and validity, parametric and nonparametric tests, and the analysis and reporting of findings in SPSS.",
     page: "survey-methodology.html",
     folder: "notes/survey-methodology/",
     prefix: "SM",
@@ -173,9 +173,18 @@ window.LECTURE_NOTES = {
       { week: 7, date: "10 November 2026",
         title: "Review before the midterm",
         detail: "Questions and answers on the topics of weeks 1-6 in preparation for the midterm exam." },
-      { week: 9, date: "24 November 2026",
-        title: "Data screening and reliability analysis in software",
-        detail: "Getting to know the data, reverse coding and reliability analysis in a software environment." },
+      { week: 9, date: "1 December 2026",
+        title: "Data screening, reverse coding and reliability analysis in SPSS",
+        detail: "Opening a survey dataset in SPSS, reverse-scoring negatively worded items, computing a scale score, and running Cronbach's alpha with item analysis. This week also opens the final project: each team reports its own survey dataset by filling in the report template, and the sample report shows the expected content and format.",
+        materials: {
+          note: "The sample report is fully worked on a fictional dataset; every table in it can be reproduced in SPSS with the sample dataset and the SPSS syntax. Team datasets and survey forms will be added to this week.",
+          files: [
+            { file: "SM_Sample_Report.pdf", label: "Sample report", ext: "pdf" },
+            { file: "SM_Report_Template.docx", label: "Report template", ext: "docx" },
+            { file: "SM_Sample_Data.csv", label: "Sample dataset", ext: "csv" },
+            { file: "SM_Sample_Syntax.sps", label: "SPSS syntax", ext: "sps" }
+          ]
+        } },
       { week: 10, date: "1 December 2026",
         title: "Descriptive statistics",
         detail: "Computing descriptive statistics; frequency distributions and their presentation in graphs." },

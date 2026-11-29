@@ -17,7 +17,13 @@
   function publishedWeeks(c){
     var notes = c.files[0];
     return Promise.all(c.weeks.map(function(w){
-      return exists(c.folder + fileName(c, w, notes)).then(function(ok){ return ok ? w : null; });
+      return exists(c.folder + fileName(c, w, notes)).then(function(ok){
+        if (ok) return w;
+        /* a week without notes is shown when its first material file is online */
+        if (w.materials && w.materials.files && w.materials.files.length)
+          return exists(c.folder + w.materials.files[0].file).then(function(m){ return m ? w : null; });
+        return null;
+      });
     })).then(function(list){ return list.filter(Boolean); });
   }
 
@@ -75,6 +81,21 @@
     });
   }
 
+  /* Materials block inside a week; each file shown only when online */
+  function materialsBlock(c, w){
+    var m = w.materials;
+    if (!m || !m.files || !m.files.length) return Promise.resolve('');
+    return Promise.all(m.files.map(function(f){
+      var url = c.folder + f.file;
+      return exists(url).then(function(ok){ return ok ? chip(url, f.label, f.ext, f.download) : ''; });
+    })).then(function(chips){
+      var html = chips.join('');
+      if (!html) return '';
+      return '<div class="week-files">' + html + '</div>' +
+        (m.note ? '<p class="week-reading">' + esc(m.note) + '</p>' : '');
+    });
+  }
+
   function renderCourse(key){
     var c = DATA[key];
     var list = document.getElementById('weeks');
@@ -90,19 +111,21 @@
       return Promise.all(ws.map(function(w){
         return Promise.all(c.files.map(function(f, i){
           var url = c.folder + fileName(c, w, f);
-          return (i === 0 ? Promise.resolve(true) : exists(url)).then(function(ok){
+          return exists(url).then(function(ok){
             return ok ? chip(url, f.label, f.ext) : '';
           });
         })).then(function(chips){
-          return assignmentBlock(c, w).then(function(asg){ return [chips, asg]; });
+          return assignmentBlock(c, w).then(function(asg){
+            return materialsBlock(c, w).then(function(mat){ return [chips, asg, mat]; });
+          });
         }).then(function(res){
-          var chips = res[0], asg = res[1];
+          var chips = res[0], asg = res[1], mat = res[2];
           return '<article class="week" id="week-' + pad(w.week) + '">' +
             '<div class="week-when"><b>Week ' + pad(w.week) + '</b><span>' + esc(w.date) + '</span></div>' +
             '<div class="week-body"><h3>' + esc(w.title) + '</h3>' +
             '<p>' + esc(w.detail) + '</p>' +
             (w.reading ? '<p class="week-reading"><span>Reading</span>' + esc(w.reading) + '</p>' : '') +
-            '<div class="week-files">' + chips.join('') + '</div>' + asg + '</div></article>';
+            '<div class="week-files">' + chips.join('') + '</div>' + mat + asg + '</div></article>';
         });
       })).then(function(rows){
         list.innerHTML = rows.join('');
