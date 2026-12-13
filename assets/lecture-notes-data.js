@@ -108,7 +108,7 @@ window.LECTURE_NOTES = {
       { week: 11, date: "14 December 2026",
         title: "Dates and text",
         detail: "Conversion to date type and format strings; date parts and day of the week; duration between two dates; time window checks; text cleaning; keyword indicators.",
-        reading: "McKinney 11.1-11.3, 7.4; FES 5.6" },
+        reading: "McKinney 11.1-11.3, 7.4; KMD 2.4.1-2.4.3; FES 5.6" },
       { week: 13, date: "21 December 2026",
         title: "Relationships between variables",
         detail: "Pearson correlation; twin columns and multicollinearity; VIF and standard error inflation; proxy columns; intervention columns and endogeneity; interaction and polynomial terms.",
