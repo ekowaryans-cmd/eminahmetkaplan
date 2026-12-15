@@ -92,7 +92,15 @@
         return exists(url).then(function(ok){ return ok ? chip(url, f.label, f.ext, f.download) : ''; });
       }));
     }
-    return Promise.all([chips(m.files), chips(teams)]).then(function(r){
+    function teamRows(list){
+      return Promise.all(list.map(function(t){
+        return chips([t].concat(t.extra || [])).then(function(cs){
+          if (!cs[0]) return '';
+          return '<div class="team-row">' + cs.join('') + '</div>';
+        });
+      }));
+    }
+    return Promise.all([chips(m.files), teamRows(teams)]).then(function(r){
       var html = r[0].join(''), teamHtml = r[1].join('');
       if (!html && !teamHtml) return '';
       return (html ? '<div class="week-files">' + html + '</div>' : '') +

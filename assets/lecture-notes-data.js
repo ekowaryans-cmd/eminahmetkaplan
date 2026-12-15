@@ -177,7 +177,7 @@ window.LECTURE_NOTES = {
         title: "Final project: team files, sample report and report template",
         detail: "Each team reports its own survey dataset by filling in the report template; the sample report shows the expected content and format.",
         materials: {
-          note: "The sample report is fully worked on a fictional dataset; every table in it can be reproduced in SPSS with the sample dataset and the SPSS syntax. Each team downloads its own zip file, which contains the team's survey form (Word) and dataset (CSV). When opening a CSV file in SPSS, select only Comma as the delimiter and Period as the decimal symbol in the Text Import Wizard; answers that contain spaces are written with underscores in the data files.",
+          note: "The sample report is fully worked on a fictional dataset; every table in it can be reproduced in SPSS with the sample dataset and the SPSS syntax. Each team downloads its own zip file, which contains the team's survey form (Word) and dataset (CSV). When opening a CSV file in SPSS, select only Comma as the delimiter and Period as the decimal symbol in the Text Import Wizard; answers that contain spaces are written with underscores in the data files. Each team's dataset is also available as an SPSS data file (Team1_Data.sav to Team5_Data.sav, next to the team's zip file); it holds the same data as the CSV file, opens directly in SPSS without the Text Import Wizard, and already contains the variable labels and value labels.",
           files: [
             { file: "SM_Sample_Report.pdf", label: "Sample report", ext: "pdf" },
             { file: "SM_Report_Template.docx", label: "Report template", ext: "docx" },
@@ -186,11 +186,16 @@ window.LECTURE_NOTES = {
           ],
           alert: "Find your team by your own student number: each team is listed by its members' entry year and the last three digits of their student numbers (e.g. 25\u2026019). If your number is missing or appears under the wrong team, contact the instructor before working on the data.",
           teams: [
-            { file: "SM_Team1_Exercise.zip", label: "Team 1 (Exercise): 25…006, 25…019, 25…025", ext: "zip", download: "SM_Team1_Exercise.zip" },
-            { file: "SM_Team2_Nutrition.zip", label: "Team 2 (Nutrition): 25…013, 25…021, 25…032", ext: "zip", download: "SM_Team2_Nutrition.zip" },
-            { file: "SM_Team3_Education.zip", label: "Team 3 (Education): 25…014, 25…016, 25…018", ext: "zip", download: "SM_Team3_Education.zip" },
-            { file: "SM_Team4_Social_Media.zip", label: "Team 4 (Social media): 25…017, 25…023, 26…016", ext: "zip", download: "SM_Team4_Social_Media.zip" },
-            { file: "SM_Team5_Life_Satisfaction.zip", label: "Team 5 (Life satisfaction): 25…005, 25…009, 25…022, 25…029", ext: "zip", download: "SM_Team5_Life_Satisfaction.zip" }
+            { file: "SM_Team1_Exercise.zip", label: "Team 1 (Exercise): 25…006, 25…019, 25…025", ext: "zip", download: "SM_Team1_Exercise.zip",
+              extra: [{ file: "SM_Team1_Data.sav", label: "Team1_Data.sav (SPSS data file)", ext: "sav", download: "Team1_Data.sav" }] },
+            { file: "SM_Team2_Nutrition.zip", label: "Team 2 (Nutrition): 25…013, 25…021, 25…032", ext: "zip", download: "SM_Team2_Nutrition.zip",
+              extra: [{ file: "SM_Team2_Data.sav", label: "Team2_Data.sav (SPSS data file)", ext: "sav", download: "Team2_Data.sav" }] },
+            { file: "SM_Team3_Education.zip", label: "Team 3 (Education): 25…014, 25…016, 25…018", ext: "zip", download: "SM_Team3_Education.zip",
+              extra: [{ file: "SM_Team3_Data.sav", label: "Team3_Data.sav (SPSS data file)", ext: "sav", download: "Team3_Data.sav" }] },
+            { file: "SM_Team4_Social_Media.zip", label: "Team 4 (Social media): 25…017, 25…023, 26…016", ext: "zip", download: "SM_Team4_Social_Media.zip",
+              extra: [{ file: "SM_Team4_Data.sav", label: "Team4_Data.sav (SPSS data file)", ext: "sav", download: "Team4_Data.sav" }] },
+            { file: "SM_Team5_Life_Satisfaction.zip", label: "Team 5 (Life satisfaction): 25…005, 25…009, 25…022, 25…029", ext: "zip", download: "SM_Team5_Life_Satisfaction.zip",
+              extra: [{ file: "SM_Team5_Data.sav", label: "Team5_Data.sav (SPSS data file)", ext: "sav", download: "Team5_Data.sav" }] }
           ]
         } },
       { week: 10, date: "8 December 2026",
