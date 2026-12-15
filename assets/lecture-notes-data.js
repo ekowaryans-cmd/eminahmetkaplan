@@ -202,6 +202,7 @@ window.LECTURE_NOTES = {
         title: "Introduction to SPSS: data screening, reverse coding and reliability analysis",
         detail: "Opening a survey dataset in SPSS, reverse-scoring negatively worded items, computing a scale score, and running Cronbach's alpha with item analysis." },
       { week: 11, date: "15 December 2026",
+          notice: "Important note (updated 15 December 2026): Your team's SPSS data file has been added to Week 9. Find it in Week 9, next to your team's zip file (Team1_Data.sav to Team5_Data.sav). It holds the same data as the CSV file in your zip, opens directly in SPSS, and already contains the variable labels and value labels.",
         title: "Descriptive statistics, normality, t test and analysis of variance in SPSS",
         detail: "Sample profile and descriptive statistics, the Shapiro-Wilk normality test, the independent-samples t test with Cohen's d, one-way analysis of variance with eta squared and the Tukey test, and transferring the results to the report tables." },
       { week: 12, date: "22 December 2026",

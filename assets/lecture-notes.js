@@ -136,7 +136,7 @@
           var chips = res[0], asg = res[1], mat = res[2];
           return '<article class="week" id="week-' + pad(w.week) + '">' +
             '<div class="week-when"><b>Week ' + pad(w.week) + '</b><span>' + esc(w.date) + '</span></div>' +
-            '<div class="week-body"><h3>' + esc(w.title) + '</h3>' +
+            '<div class="week-body">' + (w.notice ? '<p class="week-notice">' + esc(w.notice) + '</p>' : '') + '<h3>' + esc(w.title) + '</h3>' +
             '<p>' + esc(w.detail) + '</p>' +
             (w.reading ? '<p class="week-reading"><span>Reading</span>' + esc(w.reading) + '</p>' : '') +
             '<div class="week-files">' + chips.join('') + '</div>' + mat + asg + '</div></article>';
