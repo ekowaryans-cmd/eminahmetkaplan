@@ -112,10 +112,23 @@ window.LECTURE_NOTES = {
       { week: 12, date: "21 December 2026",
         title: "Relationships between variables",
         detail: "Pearson correlation and the correlation matrix; what correlation cannot see (non-linear relationships, causation); twin columns and multicollinearity; VIF (variance inflation factor); columns that are suspiciously strong predictors of the target: retroactively updated fields, the target in disguise, and columns that record the company's past decisions (endogeneity); filter methods, chance findings and the Bonferroni correction; a seven-question relationship audit for the semester.",
-        reading: "KMD 2.4, 3.5.1-3.5.2; APM 3.5, 19.4; McKinney 5.3" },
+        reading: "KMD 2.4, 3.5.1-3.5.2; APM 3.5, 19.4; McKinney 5.3",
+        notice: "Assignment 3 is now available (see the box below). It is a rehearsal for the final exam: the final exam will be held in the computer lab in Spyder in exactly the same format. You copy each code from the code list into the matching blank of the script, run the cell, and write the code number, the number you read from the output and a one-sentence comment on the answer sheet. The command card may be brought to the final exam. Due: 28 December 2026, start of class; we will solve the assignment together in that class.",
+        assignment: {
+          label: "Assignment 3",
+          title: "End-to-end data preparation in Spyder (final exam rehearsal)",
+          due: "28 December 2026, start of class",
+          dueISO: "2026-12-28T09:30:00+03:00",
+          note: "Download the assignment PDF and the data package (zip). Unzip the package and open odev3_betik.py in Spyder from the Odev3_Veri folder; the data files must be in the same folder. Run the solved example cell first. Each of the eight sections (Weeks 2-12) reads its own file, so a mistake in one section does not affect the others. The code list has 21 lines: 16 are correct and 5 run without error but give a wrong result. The command card summarises the commands from the weekly demo scripts and may be used in the final exam. Instructions, the answer sheet and grading criteria are in the assignment PDF. This assignment adds at most 10 points to the final exam grade.",
+          files: [
+            { file: "DA_Assignment03.pdf", label: "Assignment 3", ext: "pdf" },
+            { file: "DA_Assignment03_Data.zip", label: "Data package and script", ext: "zip", download: "Odev3_Veri.zip" },
+            { file: "DA_Command_Card.pdf", label: "Command card", ext: "pdf", download: "Komut_Karti.pdf" }
+          ]
+        } },
       { week: 13, date: "28 December 2026",
         title: "Assignment solution session",
-        detail: "Solving the assignment together step by step; preparation for the final exam in the computer lab.",
+        detail: "Solving Assignment 3 together step by step; preparation for the final exam in the computer lab (same format as Assignment 3).",
         reading: "" }
     ]
   },
