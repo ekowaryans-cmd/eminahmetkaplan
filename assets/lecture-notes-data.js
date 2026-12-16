@@ -119,9 +119,10 @@ window.LECTURE_NOTES = {
           title: "End-to-end data preparation in Spyder (final exam rehearsal)",
           due: "28 December 2026, start of class",
           dueISO: "2026-12-28T09:30:00+03:00",
-          note: "Download the assignment PDF and the data package (zip). Unzip the package and open odev3_betik.py in Spyder from the Odev3_Veri folder; the data files must be in the same folder. Run the solved example cell first. Each of the eight sections (Weeks 2-12) reads its own file, so a mistake in one section does not affect the others. The code list has 21 lines: 16 are correct and 5 run without error but give a wrong result. The command card summarises the commands from the weekly demo scripts and may be used in the final exam. Instructions, the answer sheet and grading criteria are in the assignment PDF. This assignment adds at most 10 points to the final exam grade.",
+          note: "Download the assignment PDF and the data package (zip). Unzip the package and open odev3_betik.py in Spyder from the Odev3_Veri folder; the data files must be in the same folder. Run the solved example cell first. Each of the eight sections (Weeks 2-12) reads its own file, so a mistake in one section does not affect the others. The code list has 21 lines: 16 are correct and 5 run without error but give a wrong result. The command card summarises the commands from the weekly demo scripts and may be used in the final exam. Instructions, the answer sheet and grading criteria are in the assignment PDF; the Word version is the same document, so you can fill in the answer sheet on your computer and submit it as Word or PDF. This assignment adds at most 10 points to the final exam grade.",
           files: [
             { file: "DA_Assignment03.pdf", label: "Assignment 3", ext: "pdf" },
+            { file: "DA_Assignment03.docx", label: "Assignment 3 (Word, editable)", ext: "docx", download: "Odev3.docx" },
             { file: "DA_Assignment03_Data.zip", label: "Data package and script", ext: "zip", download: "Odev3_Veri.zip" },
             { file: "DA_Command_Card.pdf", label: "Command card", ext: "pdf", download: "Komut_Karti.pdf" }
           ]
