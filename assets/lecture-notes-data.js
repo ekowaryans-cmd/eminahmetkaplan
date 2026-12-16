@@ -109,14 +109,14 @@ window.LECTURE_NOTES = {
         title: "Dates and text",
         detail: "Conversion to date type and format strings; date parts and day of the week; duration between two dates; time window checks; text cleaning; keyword indicators.",
         reading: "McKinney 11.1-11.3, 7.4; KMD 2.4.1-2.4.3; FES 5.6" },
-      { week: 13, date: "21 December 2026",
+      { week: 12, date: "21 December 2026",
         title: "Relationships between variables",
-        detail: "Pearson correlation; twin columns and multicollinearity; VIF and standard error inflation; proxy columns; intervention columns and endogeneity; interaction and polynomial terms.",
-        reading: "Gujarati & Porter, multicollinearity chapter; FES 6" },
-      { week: 14, date: "28 December 2026",
-        title: "Feature selection and semester synthesis",
-        detail: "Filter methods; noise threshold; multiple comparisons and the Bonferroni correction; overfitting; the seven-step relationship audit; a short question-and-answer session and final exam guide.",
-        reading: "FES 10-11; PF Ch. 5" }
+        detail: "Pearson correlation and the correlation matrix; what correlation cannot see (non-linear relationships, causation); twin columns and multicollinearity; VIF (variance inflation factor); columns that are suspiciously strong predictors of the target: retroactively updated fields, the target in disguise, and columns that record the company's past decisions (endogeneity); filter methods, chance findings and the Bonferroni correction; a seven-question relationship audit for the semester.",
+        reading: "KMD 2.4, 3.5.1-3.5.2; APM 3.5, 19.4; McKinney 5.3" },
+      { week: 13, date: "28 December 2026",
+        title: "Assignment solution session",
+        detail: "Solving the assignment together step by step; preparation for the final exam in the computer lab.",
+        reading: "" }
     ]
   },
 
